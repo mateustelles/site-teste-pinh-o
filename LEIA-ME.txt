@@ -1,0 +1,11 @@
+SITE DE TESTE - GARRAFA PINHÃO (produto fictício)
+
+Ver no seu computador:
+  1. Instale o Node.js (versão LTS) em nodejs.org
+  2. Abra esta pasta, clique na barra de endereço, digite cmd e aperte Enter
+  3. Digite: npm install   (espere terminar)
+  4. Digite: npm run dev   e abra o endereço que aparecer (http://localhost:5173)
+
+Configuração para o Cloudflare Pages:
+  Comando de build:  npm run build
+  Pasta de saída:    dist

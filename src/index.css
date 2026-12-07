@@ -1,0 +1,29 @@
+:root{--verde:#2f4a3a;--verde-2:#3e6150;--terra:#c56b3c;--creme:#f4ede1;--areia:#e8c48a;--tinta:#1d2a22;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--creme);color:var(--tinta);font:17px/1.6 "Figtree",system-ui,sans-serif}
+h1,h2{font-family:"Fraunces",Georgia,serif;font-weight:800;line-height:1.05;margin:0;text-wrap:balance}
+p{margin:0}
+.wrap{width:min(1080px,100% - 40px);margin-inline:auto}
+.aviso{background:var(--tinta);color:var(--creme);text-align:center;font-size:14px;padding:8px 16px}
+header{padding:22px 0}
+header .wrap{display:flex;justify-content:space-between;align-items:center}
+.logo{font-family:"Fraunces",serif;font-weight:800;font-size:24px;color:var(--verde)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:30px 0 70px}
+.hero h1{font-size:clamp(42px,6vw,76px);color:var(--verde)}
+.hero p{margin-top:18px;font-size:19px;max-width:44ch;color:#44514a}
+.preco{margin-top:26px;display:flex;align-items:baseline;gap:12px}
+.preco b{font-family:"Fraunces",serif;font-size:40px;color:var(--terra)}
+.preco s{color:#7a8580}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:999px;border:0;background:var(--verde);color:var(--creme);font:700 17px "Figtree",sans-serif;cursor:pointer;margin-top:22px;transition:transform .2s,background-color .2s}
+.btn:hover{background:var(--verde-2);transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid var(--terra);outline-offset:3px}
+.palco{background:var(--verde);border-radius:28px;aspect-ratio:4/5;display:grid;place-items:center;position:relative;overflow:hidden}
+.palco::before{content:"";position:absolute;width:70%;aspect-ratio:1;border-radius:50%;background:var(--verde-2);bottom:-18%}
+.cores{display:flex;gap:10px;margin-top:22px}
+.cores button{width:40px;height:40px;border-radius:50%;border:3px solid transparent;cursor:pointer;outline-offset:3px}
+.cores button[aria-pressed="true"]{border-color:var(--tinta)}
+.feat{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;padding:60px 0;border-top:1px solid #d8cdb9}
+.feat h2{font-size:26px;color:var(--verde)}
+.feat p{margin-top:8px;color:#44514a}
+footer{padding:28px 0 40px;color:#6b7670;font-size:14px;border-top:1px solid #d8cdb9}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.palco{max-width:380px;width:100%;margin-inline:auto}.feat{grid-template-columns:1fr}}
